@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+
+# Visual Studio Code
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+*.dbmdl
+
+# Publish and build artifacts
+*.Publish.xml
+*.publishproj
+
+# Other
+*.config
